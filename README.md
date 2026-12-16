@@ -26,7 +26,7 @@
 ## 安裝
 
 ```powershell
-git clone <這個專案的網址>
+git clone https://github.com/karta353962-dot/AwayLock.git
 cd AwayLock
 powershell -ExecutionPolicy Bypass -File .\build.ps1     # 編譯，輸出到 bin\AwayLock.exe
 powershell -ExecutionPolicy Bypass -File .\install.ps1   # 安裝到 %LOCALAPPDATA%\Programs\AwayLock 並開機自動啟動
